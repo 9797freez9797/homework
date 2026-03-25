@@ -1,0 +1,21 @@
+git init
+
+Создал .gitignore
+
+git add .
+
+git commit -m 'homework'
+
+git remote add origin https://github.com/9797freez9797/homework.git
+
+git checkout -b homework_blog
+
+Сделал папку blog и файлы
+
+git add .
+
+git commit -m 'added blog folder'
+
+git checkout master
+
+git push -u origin master
